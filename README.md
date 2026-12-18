@@ -32,7 +32,7 @@ I'm currently learning through personal projects, experimentation, and AI-assist
 ## 🛠️ Technologies & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,robloxstudio,lua&theme=dark" />
 </p>
 
 - Roblox Studio
